@@ -1,6 +1,6 @@
 import Title from './components/Title/Title.jsx'
 import './App.css'
-
+import InputFields from './components/InputFields/InputFields.jsx'
 function App() {
     return (
         <main className="app-header">
@@ -10,6 +10,7 @@ function App() {
                 alt="Personal Expense Tracker logo"
             />
             <Title />
+            <InputFields />
         </main>
     )
 }
