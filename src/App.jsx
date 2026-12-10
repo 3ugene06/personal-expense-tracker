@@ -1,30 +1,14 @@
-import Title from './components/Title/Title.jsx'
-import './App.css'
-import InputFields from './components/InputFields/InputFields.jsx'
+
+import { useState } from 'react'
+import Login from './pages/LoginFolder/Login.jsx'
+import Dashboard from './pages/DashboardFolder/Dashboard.jsx'
+
 function App() {
-    return (
-        <main className="app-header">
-            
-            <img
-                className="app-logo"
-                src="/Blue%20Wallet%20Finance%20Icon.png"
-                alt="Personal Expense Tracker logo"
-            />
+    const [showDashboard, setShowDashboard] = useState(false)
 
-            <Title />
-            <InputFields />
-            <div className="auth-actions">
-                <button className="login-button" type="button">
-                    Login
-                </button>
-                <p className="auth-divider">or</p>
-                <button className="create-account-button" type="button">
-                    Create Account
-                </button>
-            </div>
-        </main>
-    )
+    return showDashboard
+        ? <Dashboard />
+        : <Login onLogin={() => setShowDashboard(true)} />
 }
-
 
 export default App
