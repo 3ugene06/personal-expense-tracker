@@ -1,9 +1,41 @@
 import './Dashboard.css'
+import Cards from '../../components/Cards/Cards.jsx'
 
 
 function Dashboard() {
     return (
-        <h1>Hello!</h1>
+        <div className="dashboard">
+            <header className="dashboard-header">
+                <h1>Hello!</h1>
+                <h2>Here's your summary</h2>
+            </header>
+            <section className="summary-grid" aria-label="Expense summary">
+                <Cards
+                    icon="/balance-icon.png"
+                    value="P15,000"
+                    label="Balance"
+                    tone="balance"
+                />
+                <Cards
+                    icon="/income-icon.png"
+                    value="P20,000"
+                    label="Income"
+                    tone="income"
+                />
+                <Cards
+                    icon="/expenses-icon.png"
+                    value="P5,000"
+                    label="Expenses"
+                    tone="expenses"
+                />
+                <Cards
+                    icon="/transactions-icon.png"
+                    value="12"
+                    label="Transactions"
+                    tone="transactions"
+                />
+            </section>
+        </div>
     )
 }
 

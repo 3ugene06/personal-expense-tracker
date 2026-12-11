@@ -1,0 +1,73 @@
+.summary-card {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 180px;
+    padding: 12px;
+    border: 1px solid #eef0f4;
+    border-radius: 18px;
+    background: #fff;
+    box-shadow: 0 5px 14px rgb(15 23 42 / 7%);
+    text-align: center;
+}
+
+.summary-card img {
+    width: 82px;
+    height: 82px;
+    object-fit: contain;
+}
+
+.summary-card h3 {
+    margin: 4px 0 0;
+    color: #1f2937;
+    font-size: clamp(20px, 5vw, 28px);
+    overflow-wrap: anywhere;
+}
+
+.summary-card p {
+    margin-top: 6px;
+    margin-bottom: 0;
+    color: #64748b;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.summary-card.balance p {
+    color: #16a34a;
+}
+
+.summary-card.income p {
+    color: #2563eb;
+}
+
+.summary-card.expenses p {
+    color: #ef4444;
+}
+
+.summary-card.transactions p {
+    color: #64748b;
+}
+
+@media (max-width: 400px) {
+    .summary-card {
+        min-height: 155px;
+        padding: 8px;
+    }
+
+    .summary-card img {
+        width: 68px;
+        height: 68px;
+    }
+
+    .summary-card p {
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 700px) {
+    .summary-card {
+        min-height: 200px;
+    }
+}
