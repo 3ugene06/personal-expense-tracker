@@ -1,0 +1,44 @@
+.btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    border: 0;
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 160ms ease, transform 160ms ease;
+}
+
+.btn:focus-visible {
+    outline: 3px solid rgb(37 99 235 / 30%);
+    outline-offset: 3px;
+}
+
+.btn-addTransaction {
+    width: 100%;
+    min-height: 76px;
+    border-radius: 18px;
+    background: #2770de;
+    color: #fff;
+    box-shadow: 0 8px 15px rgb(37 99 235 / 24%);
+    font-size: clamp(24px, 5vw, 34px);
+}
+
+.btn-addTransaction span[aria-hidden="true"] {
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.btn-addTransaction:hover {
+    background: #1f63c9;
+}
+
+@media (max-width: 400px) {
+    .btn-addTransaction {
+        min-height: 74px;
+        gap: 10px;
+        font-size: 22px;
+    }
+}

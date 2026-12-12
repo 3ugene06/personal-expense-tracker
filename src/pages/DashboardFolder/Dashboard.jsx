@@ -1,6 +1,6 @@
 import './Dashboard.css'
 import Cards from '../../components/Cards/Cards.jsx'
-
+import Button from '../../components/Buttons/Button.jsx'
 
 function Dashboard() {
     return (
@@ -35,6 +35,13 @@ function Dashboard() {
                     tone="transactions"
                 />
             </section>
+            <div className="dashboard-action">
+                <Button
+                    label="Add Transaction"
+                    icon="+"
+                    type="addTransaction"
+                />
+            </div>
         </div>
     )
 }

@@ -29,6 +29,14 @@
     gap: 14px;
 }
 
+.dashboard-action {
+    width: 100%;
+    max-width: 520px;
+    margin-top: 20px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
 @media (max-width: 400px) {
     .dashboard {
         width: calc(100% - 24px);
