@@ -24,6 +24,16 @@
     box-shadow: 0 8px 15px rgb(37 99 235 / 24%);
     font-size: clamp(24px, 5vw, 34px);
 }
+@media (max-width: 400px) {
+    .btn-addTransaction {
+        font-size: 15px;
+    }
+
+    .btn-addTransaction span:last-child {
+        max-width: 150px;
+        overflow-wrap: break-word;
+    }
+}
 
 .btn-addTransaction span[aria-hidden="true"] {
     font-size: 48px;
