@@ -36,7 +36,9 @@
     margin-right: auto;
     margin-left: auto;
 }
-
+.balance-link {
+    text-decoration: none;
+}
 @media (max-width: 400px) {
     .dashboard {
         width: calc(100% - 24px);

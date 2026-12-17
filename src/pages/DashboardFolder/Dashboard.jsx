@@ -1,7 +1,7 @@
 import './Dashboard.css'
 import Cards from '../../components/Cards/Cards.jsx'
 import Button from '../../components/Buttons/Button.jsx'
-
+import {Link} from 'react-router'
 function Dashboard() {
     return (
         <div className="dashboard">
@@ -10,12 +10,14 @@ function Dashboard() {
                 <h2>Here's your summary</h2>
             </header>
             <section className="summary-grid" aria-label="Expense summary">
-                <Cards
-                    icon="/balance-icon.png"
-                    value="P15,000"
-                    label="Balance"
-                    tone="balance"
-                />
+                <Link className="balance-link" to ="/balance">
+                    <Cards
+                        icon="/balance-icon.png"
+                        value="P15,000"
+                        label="Balance"
+                        tone="balance"
+                    />
+                </Link>
                 <Cards
                     icon="/income-icon.png"
                     value="P20,000"
