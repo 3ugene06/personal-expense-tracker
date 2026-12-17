@@ -1,0 +1,13 @@
+.balance {
+    display: flex;
+    flex-direction: column;
+    width: calc(100% - 32px);
+    max-width: 1000px;
+    margin: 0 auto;
+    padding-top: 16px;
+}
+
+.balance > .btn-Back {
+    align-self: flex-end;
+}
+

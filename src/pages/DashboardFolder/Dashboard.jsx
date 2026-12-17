@@ -18,24 +18,30 @@ function Dashboard() {
                         tone="balance"
                     />
                 </Link>
-                <Cards
-                    icon="/income-icon.png"
-                    value="P20,000"
-                    label="Income"
-                    tone="income"
-                />
-                <Cards
-                    icon="/expenses-icon.png"
-                    value="P5,000"
-                    label="Expenses"
-                    tone="expenses"
-                />
-                <Cards
-                    icon="/transactions-icon.png"
-                    value="12"
-                    label="Transactions"
-                    tone="transactions"
-                />
+                <div className="summary-card-cell">
+                    <Cards
+                        icon="/income-icon.png"
+                        value="P20,000"
+                        label="Income"
+                        tone="income"
+                    />
+                </div>
+                <div className="summary-card-cell">
+                    <Cards
+                        icon="/expenses-icon.png"
+                        value="P5,000"
+                        label="Expenses"
+                        tone="expenses"
+                    />
+                </div>
+                <div className="summary-card-cell">
+                    <Cards
+                        icon="/transactions-icon.png"
+                        value="12"
+                        label="Transactions"
+                        tone="transactions"
+                    />
+                </div>
             </section>
             <div className="dashboard-action">
                 <Button
