@@ -1,19 +1,28 @@
-import Button from "../../components/Buttons/Button.jsx";
-import {useNavigate} from 'react-router'
+import { useNavigate } from 'react-router'
 import './Balance.css'
 
-function Balance(){
+function Balance() {
     const navigate = useNavigate();
-    return(
-        <div className="balance">
-            <Button
-                label="Back"
-                icon="←"
-                type="Back"
-                onClick={() => navigate(-1)}
-            />
-            <h1>Current Balance</h1>
-        </div>
+    return (
+        <main className="balance-page">
+            <header className="balance-header">
+                <div className="balance-header-top">
+                    <img className="balance-header-icon" src="/balance-icon.png" alt="" />
+                    <h2>Balance Details</h2>
+                    <button
+                        className="balance-close"
+                        type="button"
+                        aria-label="Close balance details"
+                        onClick={() => navigate(-1)}
+                    >
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+            </header>
+            <section className="balance-content">
+                <h1>Current Balance</h1>
+            </section>
+        </main>
     )
 }
 

@@ -1,13 +1,86 @@
-.balance {
+.balance-page {
+    min-height: 100vh;
+}
+
+.balance-header {
     display: flex;
-    flex-direction: column;
-    width: calc(100% - 32px);
-    max-width: 1000px;
-    margin: 0 auto;
-    padding-top: 16px;
+    align-items: center;
+    width: 100%;
+    min-height: 64px;
+    padding: 8px clamp(12px, 3.5vw, 28px);
+    background: #078c5a;
+    color: #fff;
 }
 
-.balance > .btn-Back {
-    align-self: flex-end;
+.balance-header-top {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    gap: 10px;
 }
 
+.balance-header-icon {
+    flex: 0 0 36px;
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.balance-header h2 {
+    margin: 0;
+    font-size: clamp(18px, 3.8vw, 26px);
+    font-weight: 700;
+}
+
+.balance-close {
+    display: grid;
+    flex: 0 0 30px;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    margin-left: auto;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+}
+
+.balance-close span {
+    font-family: Arial, sans-serif;
+    font-size: 30px;
+    font-weight: 300;
+    line-height: 1;
+}
+
+.balance-close:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+}
+
+.balance-content {
+    padding: 20px clamp(14px, 4vw, 32px);
+    color: #193b68;
+}
+
+.balance-content h1 {
+    margin: 0;
+    font-size: clamp(24px, 5vw, 36px);
+    font-weight: 700;
+}
+
+@media (max-width: 480px) {
+    .balance-header-top {
+        gap: 10px;
+    }
+
+    .balance-close {
+        flex-basis: 32px;
+        width: 32px;
+        height: 32px;
+    }
+
+    .balance-close span {
+        font-size: 28px;
+    }
+}
