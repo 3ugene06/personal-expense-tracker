@@ -57,12 +57,22 @@
     outline: 2px solid #fff;
     outline-offset: 3px;
 }
-
 .balance-content {
     padding: 20px clamp(14px, 4vw, 32px);
     color: #193b68;
 }
-
+.balance-history{
+    padding: 20px clamp(14px, 4vw, 32px);
+    color: #193b68;
+}
+.income-expense-summary{
+    padding: 20px clamp(14px, 4vw, 32px);
+    color: #193b68;
+}
+.currentBalance-amount{
+    color:#187C44;
+    font-size: clamp(10px, 5vw, 40px);
+}
 .balance-content h1 {
     margin: 0;
     font-size: clamp(24px, 5vw, 36px);

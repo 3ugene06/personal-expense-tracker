@@ -1,4 +1,4 @@
-.summary-card {
+.dashboard .summary-card {
     display: flex;
     flex: 1 1 auto;
     min-width: 0;
@@ -14,22 +14,27 @@
     background: #fff;
     box-shadow: 0 5px 14px rgb(15 23 42 / 7%);
     text-align: center;
+    
 }
 
-.summary-card img {
+.balance-page .summary-card{
+    border:5px solid red;
+}
+
+.dashboard .summary-card img {
     width: 56px;
     height: 56px;
     object-fit: contain;
 }
 
-.summary-card h3 {
+.dashboard .summary-card h3 {
     margin: 4px 0 0;
     color: #1f2937;
     font-size: clamp(18px, 4vw, 22px);
     overflow-wrap: anywhere;
 }
 
-.summary-card p {
+.dashboard .summary-card p {
     margin-top: 6px;
     margin-bottom: 0;
     color: #64748b;
@@ -54,16 +59,16 @@
 }
 
 @media (max-width: 400px) {
-    .summary-card {
+    .dashboard .summary-card {
         padding: 6px;
     }
 
-    .summary-card img {
+    .dashboard .summary-card img {
         width: 48px;
         height: 48px;
     }
 
-    .summary-card p {
+    .dashboard .summary-card p {
         font-size: 13px;
     }
 }

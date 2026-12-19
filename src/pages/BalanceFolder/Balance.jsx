@@ -1,8 +1,10 @@
 import { useNavigate } from 'react-router'
 import './Balance.css'
+import Cards from '../../components/Cards/Cards.jsx'
 
 function Balance() {
     const navigate = useNavigate();
+    let CurrentBalance = 15000;
     return (
         <main className="balance-page">
             <header className="balance-header">
@@ -21,6 +23,21 @@ function Balance() {
             </header>
             <section className="balance-content">
                 <h1>Current Balance</h1>
+                <h1 className="currentBalance-amount">&#8369;{CurrentBalance}</h1>
+            </section>
+            <section className="income-expense-summary">
+                <Cards 
+                    icon="/Income and Expense Arrow Icons.png"
+                    value="P20,000"
+                    label="Total Income"
+                    tone="total-income"
+                />
+                <Cards 
+                    
+                />
+            </section>
+            <section className="balance-history">
+                <h1>Balance History</h1>
             </section>
         </main>
     )
