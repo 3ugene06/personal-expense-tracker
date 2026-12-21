@@ -6,8 +6,19 @@ function Cards({ icon, value, label, tone }) {
     return (
         <article className={`summary-card ${tone}`}>
             <img src={icon} alt={label} />
-            <h3>{value}</h3>
-            <p>{label}</p>
+            {tone === 'total-income' ? (
+                <div className="cad-text">
+                  <p>{label}</p>
+                  <h3>{value}</h3>
+                </div>
+                ): (
+                    <>
+                        <h3>{value}</h3>
+                        <p>{label}</p>
+                    </>
+                )}
+                
+            
         </article>
     )
 }

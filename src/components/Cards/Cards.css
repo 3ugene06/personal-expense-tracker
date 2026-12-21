@@ -16,6 +16,26 @@
     text-align: center;
     
 }
+.balance-page .summary-card.total-income{
+    display:flex;
+    align-items:center;
+}
+.balance-page .summary-card.total-income .cad-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.balance-page .summary-card.total-income .cad-text p,
+.balance-page .summary-card.total-income .cad-text h3 {
+    margin: 0;
+}
+.balance-page .summary-card img {
+    width: 56px;
+    height: 56px;
+    object-fit: contain;
+}
 
 .balance-page .summary-card{
     border:5px solid red;
