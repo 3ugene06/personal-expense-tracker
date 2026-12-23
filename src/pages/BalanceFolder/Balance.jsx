@@ -28,12 +28,15 @@ function Balance() {
             <section className="income-expense-summary">
                 <Cards 
                     icon="/Income and Expense Arrow Icons.png"
-                    value="P20,000"
+                    value="&#8369;20,000"
                     label="Total Income"
                     tone="total-income"
                 />
                 <Cards 
-                    
+                    icon="/Income and Expense Arrow Icons(red).png"
+                    value="&#8369;5,750"
+                    label="Total Expense"
+                    tone="total-expense"
                 />
             </section>
             <section className="balance-history">

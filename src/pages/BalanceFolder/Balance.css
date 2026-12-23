@@ -52,7 +52,13 @@
     font-weight: 300;
     line-height: 1;
 }
-
+.income-expense-summary{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap: clamp(12px, 3vw, 24px);
+    max-width: 900px;
+    margin: 0 auto;
+}
 .balance-close:focus-visible {
     outline: 2px solid #fff;
     outline-offset: 3px;
@@ -92,5 +98,10 @@
 
     .balance-close span {
         font-size: 28px;
+    }
+}
+@media (max-width: 600px) {
+    .income-expense-summary {
+        grid-template-columns: minmax(0, 1fr);
     }
 }
