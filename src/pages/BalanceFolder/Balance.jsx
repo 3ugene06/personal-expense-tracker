@@ -41,6 +41,9 @@ function Balance() {
             </section>
             <section className="balance-history">
                 <h1>Balance History</h1>
+                <ul className="balance-history-list">
+                    <li>nigga</li>
+                </ul>
             </section>
         </main>
     )

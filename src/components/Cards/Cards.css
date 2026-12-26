@@ -30,10 +30,16 @@
     height: clamp(44px, 12vw, 72px);
 }
 .balance-page .summary-card.total-income{
+    color:	#176B3A;
+    border-color:	#CDE8D5;
+    background-color:#F1FAF4;
     display:flex;
     align-items:center;
 }
 .balance-page .summary-card.total-expense{
+    color:#A93434;
+    border-color:	#F1D2D0;
+    background-color:#FFF4F3;
     display:flex;
     align-items:center;
 }
