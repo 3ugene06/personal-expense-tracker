@@ -5,6 +5,7 @@ import Cards from '../../components/Cards/Cards.jsx'
 function Balance() {
     const navigate = useNavigate();
     let CurrentBalance = 15000;
+    let listItem
     return (
         <main className="balance-page">
             <header className="balance-header">
@@ -40,8 +41,49 @@ function Balance() {
                 />
             </section>
             <section className="balance-history">
-                <h1>Balance History</h1>
+                <div className="balance-history-header">
+                    <h1>Balance History</h1>
+                    <div className="options">
+                        <select id="Months">
+                            <option value="January">January</option>
+                            <option value="February">February</option>
+                            <option value="March">March</option>
+                            <option value="April">April</option>
+                            <option value="May">May</option>
+                            <option value="June">June</option>
+                            <option value="July">July</option>
+                            <option value="August">August</option>
+                            <option value="September">September</option>
+                            <option value="October">October</option>
+                            <option value="November">November</option>
+                            <option value="December">December</option>
+                        </select>
+                        <select id="Year">
+                            <option value="2026">2026</option>
+                            <option value="2027">2027</option>
+                            <option value="2028">2028</option>
+                            <option value="2029">2029</option>
+                            <option value="2030">2030</option>
+                            <option value="2031">2031</option>
+                            <option value="2032">2032</option>
+                            <option value="2033">2033</option>
+                            <option value="2034">2034</option>
+                            <option value="2035">2035</option>
+                            <option value="2036">2036</option>
+                        </select>
+                    </div>
+                </div>
                 <ul className="balance-history-list">
+                    <li>nigga</li>
+                    <li>nigga</li>
+                    <li>nigga</li>
+                    <li>nigga</li>
+                    <li>nigga</li>
+                    <li>nigga</li>
+                    <li>nigga</li>
+                    <li>nigga</li>
+                    <li>nigga</li>
+                    <li>nigga</li>
                     <li>nigga</li>
                 </ul>
             </section>

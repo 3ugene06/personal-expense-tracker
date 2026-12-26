@@ -68,6 +68,9 @@
     color: #193b68;
 }
 .balance-history{
+    border-radius: 14px;
+    border:2px solid rgba(190, 190, 190, 0.514);
+    margin:2px 14px;
     padding: 20px clamp(14px, 4vw, 32px);
     color: #193b68;
 }
@@ -84,7 +87,17 @@
     font-size: clamp(24px, 5vw, 36px);
     font-weight: 700;
 }
-
+.balance-history-list li{
+    padding: 8px;
+    margin:20px 0;
+    list-style:none;
+    border:1px solid red;
+}
+.balance-history-header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;;
+}
 @media (max-width: 480px) {
     .balance-header-top {
         gap: 10px;
