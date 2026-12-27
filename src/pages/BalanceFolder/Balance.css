@@ -70,7 +70,7 @@
 .balance-history{
     border-radius: 14px;
     border:2px solid rgba(190, 190, 190, 0.514);
-    margin:2px 14px;
+    margin:5px 4%;
     padding: 20px clamp(14px, 4vw, 32px);
     color: #193b68;
 }
@@ -91,12 +91,49 @@
     padding: 8px;
     margin:20px 0;
     list-style:none;
-    border:1px solid red;
+    border:2px solid #DCE4EC;
+    background-color: #FFFFFF;
+    border-radius:12px;
 }
 .balance-history-header{
     display:flex;
+    flex-wrap: wrap;
     justify-content: space-between;
-    align-items: center;;
+    align-items: center;
+    gap: 12px;
+}
+.options {
+    display: flex;
+    flex-wrap: nowrap;
+    gap: 8px;
+}
+.options select{
+   margin:0 6px;
+   background-color:	#FFFFFF;
+   border:2px solid 	#DCE4EC;
+   border-radius: 8px;
+   padding: 10px 14px;
+   color:#193B68;
+   font-size: 14px;
+   cursor: pointer;
+}
+.options select:hover{
+    background-color: 	#F4F8FB;
+}
+@media (max-width: 600px) {
+    .options {
+        width: 100%;
+    }
+
+    .options select {
+        flex: 1;
+        min-width: 0;
+        width: 100%;
+        margin: 0;
+        padding: 8px;
+        font-size: 13px;
+        box-sizing: border-box;
+    }
 }
 @media (max-width: 480px) {
     .balance-header-top {
