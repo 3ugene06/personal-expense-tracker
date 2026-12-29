@@ -1,7 +1,7 @@
 import Title from '../../components/Title/Title.jsx'
 import './Login.css'
 import InputFields from '../../components/InputFields/InputFields.jsx'
-function Login({ onLogin }) {
+function Login({ onLogin, onCreateAccount }) {
     return (
         <main className="app-header">
             
@@ -18,7 +18,7 @@ function Login({ onLogin }) {
                     Login
                 </button>
                 <p className="auth-divider">or</p>
-                <button className="create-account-button" type="button">
+                <button className="create-account-button" type="button" onClick={onCreateAccount}>
                     Create Account
                 </button>
             </div>
