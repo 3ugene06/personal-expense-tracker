@@ -190,7 +190,13 @@
 .balancePlus-minus p {
     font-size: clamp(11px, 3vw, 14px);
 }
+.balancePlus-minus h1.balance-added {
+    color: #187c44;
+}
 
+.balancePlus-minus h1.balance-reduced {
+    color: #d32f2f;
+}
 @media (max-width: 480px) {
     .balance-history-list li {
         flex-wrap: wrap;

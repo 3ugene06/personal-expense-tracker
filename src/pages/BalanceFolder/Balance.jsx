@@ -8,6 +8,8 @@ function Balance() {
     let transactionTitle ="Monthly Allowance";
     let transactionDate ="December 22, 2026";
     const transactionTypes =['Income','Expense'];
+    const transactionType = transactionTypes[0];
+    const isIncome = transactionType === 'Income';
     let addedBalance = 20000;
     return (
         <main className="balance-page">
@@ -80,10 +82,12 @@ function Balance() {
                     <li>
                         <div className="title-date-type-section">
                             <h1>{transactionTitle}</h1>
-                            <p>{transactionDate}·{transactionTypes[0]}</p>
+                            <p>{transactionDate}·{transactionType}</p>
                         </div>
                         <div className="balancePlus-minus">
-                            <h1>+&#8369;{addedBalance}</h1>
+                            <h1 className={isIncome ? 'balance-added':'balance-reduced'}>
+                                {isIncome ? '+' : '-'}&#8369;{addedBalance}
+                            </h1>
                             <p>Balance:&#8369;20,000</p>
                         </div>
                     </li>
