@@ -5,7 +5,10 @@ import Cards from '../../components/Cards/Cards.jsx'
 function Balance() {
     const navigate = useNavigate();
     let CurrentBalance = 15000;
-    let listItem
+    let transactionTitle ="Monthly Allowance";
+    let transactionDate ="December 22, 2026";
+    const transactionTypes =['Income','Expense'];
+    let addedBalance = 20000;
     return (
         <main className="balance-page">
             <header className="balance-header">
@@ -74,17 +77,16 @@ function Balance() {
                     </div>
                 </div>
                 <ul className="balance-history-list">
-                    <li>nigga</li>
-                    <li>nigga</li>
-                    <li>nigga</li>
-                    <li>nigga</li>
-                    <li>nigga</li>
-                    <li>nigga</li>
-                    <li>nigga</li>
-                    <li>nigga</li>
-                    <li>nigga</li>
-                    <li>nigga</li>
-                    <li>nigga</li>
+                    <li>
+                        <div className="title-date-type-section">
+                            <h1>{transactionTitle}</h1>
+                            <p>{transactionDate}·{transactionTypes[0]}</p>
+                        </div>
+                        <div className="balancePlus-minus">
+                            <h1>+&#8369;{addedBalance}</h1>
+                            <p>Balance:&#8369;20,000</p>
+                        </div>
+                    </li>
                 </ul>
             </section>
         </main>

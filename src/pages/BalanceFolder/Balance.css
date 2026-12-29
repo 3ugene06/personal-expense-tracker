@@ -88,6 +88,9 @@
     font-weight: 700;
 }
 .balance-history-list li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
     padding: 8px;
     margin:20px 0;
     list-style:none;
@@ -119,6 +122,22 @@
 }
 .options select:hover{
     background-color: 	#F4F8FB;
+}
+.title-date-type-section{
+    display: flex;
+    flex-direction: column;
+    padding:0;
+}
+.title-date-type-section h1,p{
+    margin:2px;
+}
+.balancePlus-minus{
+    padding:0;
+    display:flex;
+    flex-direction: column;
+}
+.balancePlus-minus h1,p{
+    margin:2px;
 }
 @media (max-width: 600px) {
     .options {
@@ -153,5 +172,33 @@
 @media (max-width: 600px) {
     .income-expense-summary {
         grid-template-columns: minmax(0, 1fr);
+    }
+}
+
+.title-date-type-section,
+.balancePlus-minus {
+    min-width: 0;
+}
+
+.title-date-type-section h1,
+.balancePlus-minus h1 {
+    font-size: clamp(14px, 4vw, 20px);
+    overflow-wrap: anywhere;
+}
+
+.title-date-type-section p,
+.balancePlus-minus p {
+    font-size: clamp(11px, 3vw, 14px);
+}
+
+@media (max-width: 480px) {
+    .balance-history-list li {
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .balancePlus-minus {
+        margin-left: auto;
+        text-align: right;
     }
 }
