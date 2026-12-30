@@ -1,10 +1,15 @@
 import './createAccount.css';
-
+import Title from '../../components/Title/Title';
 function createAccount({onBack}){
     return(
-
-
-        <button type="button" onClick={onBack}>Back</button>
+        <div className="createAccount-wholeContent">
+            <header>
+                <Title />
+            </header>
+            <main>
+                <button type="button" onClick={onBack}>⬅ Back to Login</button>
+            </main>
+        </div>
     )
 }
 

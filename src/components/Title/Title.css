@@ -5,3 +5,9 @@
     font-size: clamp(24px, 4vw, 40px);
     font-weight: 700;
 }
+.createAccount .title{
+    font-family: "Inter", sans-serif;
+    color: #193B68;
+    font-size: clamp(24px, 4vw, 40px);
+    font-weight: 700;
+}
