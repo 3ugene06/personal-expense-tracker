@@ -11,7 +11,7 @@ function Login({ onLogin, onCreateAccount }) {
                 alt="Personal Expense Tracker logo"
             />
 
-            <Title />
+            <Title page="Login" />
             <InputFields />
             <div className="auth-actions">
                 <button className="login-button" type="button" onClick={onLogin}>

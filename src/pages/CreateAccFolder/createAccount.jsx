@@ -4,7 +4,7 @@ function createAccount({onBack}){
     return(
         <div className="createAccount-wholeContent">
             <header>
-                <Title />
+                <Title page="create-account" />
             </header>
             <main>
                 <button type="button" onClick={onBack}>⬅ Back to Login</button>

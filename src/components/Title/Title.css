@@ -1,13 +1,14 @@
-.title {
+.title-Login {
     font-family: "Inter", sans-serif;
     text-align: center;
     color: #193B68;
     font-size: clamp(24px, 4vw, 40px);
     font-weight: 700;
 }
-.createAccount .title{
+.title-create-account {
     font-family: "Inter", sans-serif;
     color: #193B68;
-    font-size: clamp(24px, 4vw, 40px);
+    font-size: clamp(14px, 4vw, 30px);
     font-weight: 700;
 }
+
