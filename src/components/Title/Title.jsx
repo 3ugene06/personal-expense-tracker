@@ -3,7 +3,13 @@ import './Title.css'
 
 function Title({page}){
     return(
-        <h1 className={`title-${page}`}>Personal Expense <br />Tracker</h1>
+        <h1 className={`title-${page}`}>
+            {page ==='create-account' ?(
+                <> Personal <br /> Expense Tracker</>
+            ):(
+                <>Personal Expense <br />Tracker</>
+            )}
+        </h1>
     )
 }
 
